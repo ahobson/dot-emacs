@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 ;;
 ;; based on code by Scott Frazer
 ;; http://scottfrazersblog.blogspot.com/2009/12/emacs-better-ido-flex-matching.html

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 ;;; my-typescript.el --- Summary
 ;;; Commentary:
 ;;; Code:

@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 (defun ahobson/ruby-end-of-block ()
   (interactive)
   (if (re-search-forward "\\( \\|;\\)end$" (line-end-position) t)

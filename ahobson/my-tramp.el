@@ -1,4 +1,5 @@
-;;; my-tramp.el --- Summary                               -*- lexical-binding: t -*-
+;; -*- lexical-binding: nil; -*-
+;;; my-tramp.el --- Summary
 ;;; Commentary:
 ;;; Code:
 

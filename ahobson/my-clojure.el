@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 (add-hook 'clojure-mode-hook 'my-turn-on-paredit)
 (add-hook 'cider-repl-mode-hook 'my-turn-on-paredit)
 

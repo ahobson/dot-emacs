@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 ;; ensure buffers are named uniquely
 (require 'grep)
 (require 'uniquify)

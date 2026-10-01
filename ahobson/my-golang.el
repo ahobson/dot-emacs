@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 ;;; my-golang.el --- Summary
 ;;; Commentary:
 ;;; Code:

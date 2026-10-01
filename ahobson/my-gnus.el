@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 (setq gnus-secondary-select-methods
       '((nnimap "macarchive"
                 (nnimap-address "localhost")

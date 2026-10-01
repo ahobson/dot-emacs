@@ -1,4 +1,4 @@
-;; -*- lexical-binding: nil; -*-
+;; -*- lexical-binding: nil -*-
 ;;; package -- ahobson init file
 ;;; Commentary:
 ;;; Trying out config
@@ -64,17 +64,18 @@
 ;; devbox global add cmake libtool mktemp
 ;; ln -s =libtool bin/glibtool
 ;; sudo ln -s =mktemp /usr/local/bin
-(use-package vterm)
-
-(use-package eat
-  :straight (eat
-             :type git :host codeberg
-             :repo "akib/emacs-eat"
-             :files ("*.el" ("term" "term/*.el") "*.texi"
-                     "*.ti" ("terminfo/e" "terminfo/e/*")
-                     ("terminfo/65" "terminfo/65/*")
-                     ("integration" "integration/*")
-                     (:exclude ".dir-locals.el" "*-tests.el"))))
+;; using ghostel now
+;; (use-package vterm)
+;; using ghostel
+;; (use-package eat
+;;   :straight (eat
+;;              :type git :host codeberg
+;;              :repo "akib/emacs-eat"
+;;              :files ("*.el" ("term" "term/*.el") "*.texi"
+;;                      "*.ti" ("terminfo/e" "terminfo/e/*")
+;;                      ("terminfo/65" "terminfo/65/*")
+;;                      ("integration" "integration/*")
+;;                      (:exclude ".dir-locals.el" "*-tests.el"))))
 
 (use-package ghostel
   :bind (("C-x m" . ghostel)

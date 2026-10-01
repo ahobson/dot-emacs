@@ -1,3 +1,4 @@
+;; -*- lexical-binding: nil; -*-
 ;;; my-python.el --- Summary
 ;;; Commentary:
 ;;; Code:
