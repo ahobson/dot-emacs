@@ -31,6 +31,12 @@
 ;; haven't used this in a long time
 ;; (global-set-key (kbd "C-c g") 'grep-in-project)
 
+(defalias 'two-col-windows
+  (kmacro "C-x 1 C-x 3 C-x 2 C-s-<right> C-x 2"))
+
+(defalias 'three-col-windows
+  (kmacro "C-x 1 C-x 3 C-x 3 C-x 2 C-s-<right> C-x 2 C-s-<right> C-x 2 C-x +"))
+
 ;; Use smex
 (global-set-key (kbd "M-x") 'smex)
 
